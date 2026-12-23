@@ -4,16 +4,16 @@
     "url": "https://ioda.inetintel.cc.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/ioda.inetintel.cc.gatech.edu.ico",
     "slug": "ioda-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.27%",
-    "uptimeDay": "96.26%",
-    "uptimeWeek": "99.47%",
+    "uptimeDay": "96.17%",
+    "uptimeWeek": "99.45%",
     "uptimeMonth": "92.17%",
     "uptimeYear": "99.11%",
     "time": 339,
-    "timeDay": 145,
-    "timeWeek": 212,
-    "timeMonth": 379,
+    "timeDay": 107,
+    "timeWeek": 194,
+    "timeMonth": 368,
     "timeYear": 330,
     "dailyMinutesDown": {
       "2025-12-30": 8,
@@ -42,7 +42,7 @@
       "2026-11-28": 1241,
       "2026-11-27": 1440,
       "2026-11-26": 695,
-      "2026-12-23": 54
+      "2026-12-23": 55
     }
   },
   {
@@ -50,17 +50,17 @@
     "url": "https://grip.inetintel.cc.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/grip.inetintel.cc.gatech.edu.ico",
     "slug": "grip-website",
-    "status": "down",
+    "status": "up",
     "uptime": "98.20%",
-    "uptimeDay": "96.59%",
-    "uptimeWeek": "99.51%",
+    "uptimeDay": "96.51%",
+    "uptimeWeek": "99.50%",
     "uptimeMonth": "83.28%",
     "uptimeYear": "96.71%",
     "time": 391,
-    "timeDay": 165,
-    "timeWeek": 535,
-    "timeMonth": 475,
-    "timeYear": 458,
+    "timeDay": 140,
+    "timeWeek": 482,
+    "timeMonth": 464,
+    "timeYear": 457,
     "dailyMinutesDown": {
       "2026-02-23": 29,
       "2026-05-07": 1303,
@@ -97,7 +97,7 @@
       "2026-11-26": 689,
       "2026-12-02": 200,
       "2026-12-01": 1440,
-      "2026-12-23": 49
+      "2026-12-23": 50
     }
   },
   {
@@ -105,17 +105,17 @@
     "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/",
     "icon": "https://icons.duckduckgo.com/ip3/api.ioda.inetintel.cc.gatech.edu.ico",
     "slug": "ioda-api",
-    "status": "down",
+    "status": "up",
     "uptime": "98.96%",
-    "uptimeDay": "96.92%",
-    "uptimeWeek": "99.56%",
+    "uptimeDay": "96.84%",
+    "uptimeWeek": "99.55%",
     "uptimeMonth": "92.38%",
     "uptimeYear": "99.14%",
-    "time": 629,
-    "timeDay": 132,
-    "timeWeek": 326,
-    "timeMonth": 2888,
-    "timeYear": 695,
+    "time": 628,
+    "timeDay": 101,
+    "timeWeek": 294,
+    "timeMonth": 2797,
+    "timeYear": 693,
     "dailyMinutesDown": {
       "2026-03-22": 12,
       "2026-04-17": 54,
@@ -143,7 +143,7 @@
       "2026-11-28": 1173,
       "2026-11-27": 1440,
       "2026-11-26": 679,
-      "2026-12-23": 44
+      "2026-12-23": 45
     }
   },
   {
@@ -151,17 +151,17 @@
     "url": "https://api.grip.inetintel.cc.gatech.edu/json/events?length=10&start=0&ts_start=2023-05-01T00%3A00&ts_end=2023-05-02T00%3A00&event_type=submoas&full",
     "icon": "https://icons.duckduckgo.com/ip3/api.grip.inetintel.cc.gatech.edu.ico",
     "slug": "grip-api",
-    "status": "down",
+    "status": "up",
     "uptime": "98.83%",
-    "uptimeDay": "97.26%",
-    "uptimeWeek": "99.61%",
+    "uptimeDay": "97.18%",
+    "uptimeWeek": "99.60%",
     "uptimeMonth": "88.36%",
     "uptimeYear": "98.85%",
-    "time": 950,
-    "timeDay": 568,
-    "timeWeek": 746,
-    "timeMonth": 717,
-    "timeYear": 977,
+    "time": 949,
+    "timeDay": 459,
+    "timeWeek": 696,
+    "timeMonth": 706,
+    "timeYear": 975,
     "dailyMinutesDown": {
       "2026-02-23": 13,
       "2026-05-12": 59,
@@ -190,7 +190,7 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 673,
-      "2026-12-23": 39
+      "2026-12-23": 41
     }
   },
   {
@@ -198,17 +198,17 @@
     "url": "https://api.grip.inetintel.cc.gatech.edu/json/blocklist",
     "icon": "https://icons.duckduckgo.com/ip3/api.grip.inetintel.cc.gatech.edu.ico",
     "slug": "grip-api-blocklist",
-    "status": "down",
+    "status": "up",
     "uptime": "98.85%",
-    "uptimeDay": "97.60%",
-    "uptimeWeek": "99.66%",
+    "uptimeDay": "97.52%",
+    "uptimeWeek": "99.65%",
     "uptimeMonth": "88.40%",
     "uptimeYear": "98.88%",
     "time": 218,
-    "timeDay": 310,
-    "timeWeek": 368,
-    "timeMonth": 402,
-    "timeYear": 292,
+    "timeDay": 211,
+    "timeWeek": 336,
+    "timeMonth": 392,
+    "timeYear": 291,
     "dailyMinutesDown": {
       "2026-02-23": 13,
       "2026-07-01": 30,
@@ -239,7 +239,7 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 666,
-      "2026-12-23": 35
+      "2026-12-23": 36
     }
   },
   {
@@ -247,16 +247,16 @@
     "url": "https://inetintel.cc.gatech.edu/",
     "icon": "https://icons.duckduckgo.com/ip3/inetintel.cc.gatech.edu.ico",
     "slug": "inet-intel-lab-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "97.93%",
-    "uptimeWeek": "99.70%",
+    "uptimeDay": "97.86%",
+    "uptimeWeek": "99.69%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.86%",
-    "time": 540,
-    "timeDay": 382,
-    "timeWeek": 371,
-    "timeMonth": 386,
+    "time": 539,
+    "timeDay": 309,
+    "timeWeek": 354,
+    "timeMonth": 381,
     "timeYear": 526,
     "dailyMinutesDown": {
       "2026-07-01": 25,
@@ -281,7 +281,7 @@
       "2026-10-02": 61,
       "2026-10-07": 31,
       "2026-10-14": 31,
-      "2026-12-23": 30
+      "2026-12-23": 31
     }
   },
   {
@@ -289,17 +289,17 @@
     "url": "https://explore.ioda.inetintel.cc.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/explore.ioda.inetintel.cc.gatech.edu.ico",
     "slug": "ioda-grafana",
-    "status": "down",
+    "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "98.27%",
-    "uptimeWeek": "99.75%",
+    "uptimeDay": "98.19%",
+    "uptimeWeek": "99.74%",
     "uptimeMonth": "92.39%",
     "uptimeYear": "99.27%",
-    "time": 546,
-    "timeDay": 356,
-    "timeWeek": 490,
-    "timeMonth": 647,
-    "timeYear": 611,
+    "time": 545,
+    "timeDay": 274,
+    "timeWeek": 453,
+    "timeMonth": 631,
+    "timeYear": 610,
     "dailyMinutesDown": {
       "2026-07-01": 21,
       "2026-07-19": 21,
@@ -324,7 +324,7 @@
       "2026-11-28": 1210,
       "2026-11-27": 1440,
       "2026-11-26": 657,
-      "2026-12-23": 25
+      "2026-12-23": 26
     }
   },
   {
@@ -332,17 +332,17 @@
     "url": "https://explore.grip.inetintel.cc.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/explore.grip.inetintel.cc.gatech.edu.ico",
     "slug": "grip-grafana",
-    "status": "down",
+    "status": "up",
     "uptime": "99.21%",
-    "uptimeDay": "98.61%",
-    "uptimeWeek": "99.80%",
+    "uptimeDay": "98.53%",
+    "uptimeWeek": "99.79%",
     "uptimeMonth": "92.45%",
     "uptimeYear": "99.29%",
-    "time": 563,
-    "timeDay": 241,
-    "timeWeek": 479,
-    "timeMonth": 1682,
-    "timeYear": 640,
+    "time": 562,
+    "timeDay": 207,
+    "timeWeek": 441,
+    "timeMonth": 1632,
+    "timeYear": 639,
     "dailyMinutesDown": {
       "2026-07-01": 16,
       "2026-07-19": 16,
@@ -367,7 +367,7 @@
       "2026-11-28": 1198,
       "2026-11-27": 1440,
       "2026-11-26": 650,
-      "2026-12-23": 20
+      "2026-12-23": 21
     }
   },
   {
@@ -375,17 +375,17 @@
     "url": "https://ioda.inetintel.cc.gatech.edu/reports/",
     "icon": "https://icons.duckduckgo.com/ip3/ioda.inetintel.cc.gatech.edu.ico",
     "slug": "ioda-reports",
-    "status": "down",
+    "status": "up",
     "uptime": "99.61%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "99.85%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "99.84%",
     "uptimeMonth": "92.48%",
     "uptimeYear": "99.21%",
     "time": 302,
-    "timeDay": 189,
-    "timeWeek": 285,
-    "timeMonth": 307,
-    "timeYear": 311,
+    "timeDay": 171,
+    "timeWeek": 268,
+    "timeMonth": 302,
+    "timeYear": 310,
     "dailyMinutesDown": {
       "2026-03-09": 510,
       "2026-07-01": 11,
@@ -412,7 +412,7 @@
       "2026-11-28": 1193,
       "2026-11-27": 1440,
       "2026-11-26": 646,
-      "2026-12-23": 15
+      "2026-12-23": 16
     }
   },
   {
@@ -420,17 +420,17 @@
     "url": "https://monitor.inetintel.cc.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/monitor.inetintel.cc.gatech.edu.ico",
     "slug": "inet-intel-monitoring-grafana",
-    "status": "down",
+    "status": "up",
     "uptime": "98.44%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "99.90%",
+    "uptimeDay": "99.20%",
+    "uptimeWeek": "99.89%",
     "uptimeMonth": "92.51%",
     "uptimeYear": "98.44%",
-    "time": 547,
-    "timeDay": 345,
-    "timeWeek": 459,
-    "timeMonth": 559,
-    "timeYear": 547,
+    "time": 546,
+    "timeDay": 249,
+    "timeWeek": 421,
+    "timeMonth": 546,
+    "timeYear": 546,
     "dailyMinutesDown": {
       "2026-07-01": 6,
       "2026-07-19": 6,
@@ -463,7 +463,7 @@
       "2026-11-27": 1440,
       "2026-11-26": 638,
       "2026-11-30": 6,
-      "2026-12-23": 10
+      "2026-12-23": 12
     }
   },
   {
@@ -471,17 +471,17 @@
     "url": "https://bgpfinder.inetintel.cc.gatech.edu/meta/collectors",
     "icon": "https://icons.duckduckgo.com/ip3/bgpfinder.inetintel.cc.gatech.edu.ico",
     "slug": "bgp-finder-api",
-    "status": "down",
+    "status": "up",
     "uptime": "98.36%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "88.54%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "88.53%",
     "uptimeYear": "98.36%",
-    "time": 340,
-    "timeDay": 127,
-    "timeWeek": 263,
-    "timeMonth": 275,
-    "timeYear": 340,
+    "time": 339,
+    "timeDay": 169,
+    "timeWeek": 257,
+    "timeMonth": 273,
+    "timeYear": 339,
     "dailyMinutesDown": {
       "2026-07-01": 1,
       "2026-07-19": 1,
@@ -510,7 +510,7 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 637,
-      "2026-12-23": 6
+      "2026-12-23": 7
     }
   },
   {
@@ -518,17 +518,17 @@
     "url": "https://ioda.inetintel.cc.gatech.edu/aggie/",
     "icon": "https://icons.duckduckgo.com/ip3/ioda.inetintel.cc.gatech.edu.ico",
     "slug": "aggie",
-    "status": "down",
+    "status": "up",
     "uptime": "97.88%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.91%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.90%",
     "uptimeMonth": "92.40%",
     "uptimeYear": "97.88%",
-    "time": 189,
-    "timeDay": 93,
-    "timeWeek": 142,
-    "timeMonth": 227,
-    "timeYear": 189,
+    "time": 188,
+    "timeDay": 74,
+    "timeWeek": 132,
+    "timeMonth": 222,
+    "timeYear": 188,
     "dailyMinutesDown": {
       "2026-09-04": 2,
       "2026-09-07": 2,
@@ -547,7 +547,7 @@
       "2026-11-26": 628,
       "2026-11-30": 70,
       "2026-12-16": 9,
-      "2026-12-23": 1
+      "2026-12-23": 2
     }
   }
 ]
